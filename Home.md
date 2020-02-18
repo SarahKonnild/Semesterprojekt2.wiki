@@ -1,0 +1,1 @@
+Dette er logbogen for Gruppe 02 på Softwareteknologi. Her vil vi dele vores (intime) samtaler i løbet af gruppemøderne :-P
