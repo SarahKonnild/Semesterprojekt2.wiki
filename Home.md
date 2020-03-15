@@ -1,1 +1,1 @@
-Dette er logbogen for Gruppe 02 på Softwareteknologi. Her vil vi dele vores (intime) samtaler i løbet af gruppemøderne :-P
+Dette er logbogen for Gruppe 02 på Softwareteknologi. Her vil det være muligt at finde en opsummering af de projekt-relevante samtaler der har været afholdt i løbet af møderne, med nogle af de vigtigste punkter som er blevet aftalt. 
